@@ -88,8 +88,8 @@ flutter run
 
 | Đăng nhập | Trang chủ | Lưới chức năng (BCN) | 
 | :---: | :---: | :---: | :---: |
-| ![alt text](screenshot\image-1.png) | ![alt text](screenshot\image-2.png) | ![alt text](screenshot\image-3.png) | 
+| ![alt text](screenshot/image-1.png) | ![alt text](screenshot/image-2.png) | ![alt text](screenshot/image-3.png) | 
 
 | Duyệt đăng ký | Quản lý thành viên | Hồ sơ & Dark Mode |
 | :---: | :---: | :---: | :---: |
-| ![alt text](screenshot\image-4.png) | ![alt text](screenshot\image-5.png) | ![alt text](screenshot\image-6.png) |
+| ![alt text](screenshot/image-4.png) | ![alt text](screenshot/image-5.png) | ![alt text](screenshot/image-6.png) |
